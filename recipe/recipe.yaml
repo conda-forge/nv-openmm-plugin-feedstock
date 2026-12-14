@@ -25,7 +25,7 @@ source:
     - setup-conda.patch
 
 build:
-  number: 0
+  number: 1
   # libcupo exists for CUDA 13.4 or a newer CUDA 13, and for x86_64 only.
   skip:
     - not (linux and x86_64)
